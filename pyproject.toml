@@ -1,0 +1,11 @@
+[project]
+name = "solana-ecosystem-pulse"
+version = "1.0.0"
+description = "Dependency-free Solana ecosystem health collector and interactive report"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Hyunsik Parker" }]
+dependencies = []
+
+[tool.setuptools.package-data]
+solana_pulse = ["templates/*.html"]

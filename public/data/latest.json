@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-31T00:34:06Z",
+  "network_name": "Solana mainnet-beta",
+  "status": "ready",
+  "network": {
+    "health": "ok",
+    "absolute_slot": 443016359,
+    "block_height": 421064101,
+    "epoch": 1025,
+    "epoch_progress_pct": 50.08310185185185,
+    "transaction_count": 543591012910,
+    "tps": 4501.766666666666,
+    "non_vote_tps": 2373.4333333333334,
+    "slot_time_ms": 317.46031746031747,
+    "validator_count": 697,
+    "active_validator_count": 678,
+    "delinquent_validator_count": 19,
+    "active_stake_sol": 436991732.1920467,
+    "delinquent_stake_sol": 136157.467134112,
+    "total_supply_sol": 633173233.496083,
+    "circulating_supply_sol": 585121550.1237813,
+    "median_priority_fee_micro_lamports_per_cu": 0.0,
+    "median_nonzero_priority_fee_micro_lamports_per_cu": null
+  },
+  "economics": {
+    "sol_price_usd": 102.17,
+    "sol_price_change_24h_pct": -2.991077068071236,
+    "sol_market_cap_usd": 59754565220.298615,
+    "sol_price_updated_at": "2026-08-31T00:32:50Z",
+    "tvl_usd": 5828448354.676227,
+    "dex_volume_24h_usd": 1702774665.32,
+    "dex_volume_change_1d_pct": 1.92,
+    "fees_24h_usd": 11213986.819999998,
+    "protocol_revenue_24h_usd": 5061129.22,
+    "stablecoin_supply_usd": 15728594827.713274
+  },
+  "performance": [
+    {
+      "observed_at": "2026-08-30T23:34:06Z",
+      "slot": 443005107,
+      "sample_seconds": 60.0,
+      "tps": 4821.566666666667,
+      "non_vote_tps": 2721.85,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-30T23:35:06Z",
+      "slot": 443005299,
+      "sample_seconds": 60.0,
+      "tps": 5637.016666666666,
+      "non_vote_tps": 3451.85,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-30T23:36:06Z",
+      "slot": 443005491,
+      "sample_seconds": 60.0,
+      "tps": 5086.883333333333,
+      "non_vote_tps": 2935.95,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-30T23:37:06Z",
+      "slot": 443005678,
+      "sample_seconds": 60.0,
+      "tps": 5160.033333333334,
+      "non_vote_tps": 3046.383333333333,
+      "slot_time_ms": 320.85561497326205
+    },
+    {
+      "observed_at": "2026-08-30T23:38:06Z",
+      "slot": 443005867,
+      "sample_seconds": 60.0,
+      "tps": 4265.133333333333,
+      "non_vote_tps": 2137.45,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-30T23:39:06Z",
+      "slot": 443006056,
+      "sample_seconds": 60.0,
+      "tps": 4785.716666666666,
+      "non_vote_tps": 2655.7833333333333,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-30T23:40:06Z",
+      "slot": 443006246,
+      "sample_seconds": 60.0,
+      "tps": 4329.55,
+      "non_vote_tps": 2186.4333333333334,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-30T23:41:06Z",
+      "slot": 443006438,
+      "sample_seconds": 60.0,
+      "tps": 4737.2,
+      "non_vote_tps": 2570.983333333333,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-30T23:42:06Z",
+      "slot": 443006631,
+      "sample_seconds": 60.0,
+      "tps": 4838.716666666666,
+      "non_vote_tps": 2663.516666666667,
+      "slot_time_ms": 310.880829015544
+    },
+    {
+      "observed_at": "2026-08-30T23:43:06Z",
+      "slot": 443006823,
+      "sample_seconds": 60.0,
+      "tps": 4480.033333333334,
+      "non_vote_tps": 2316.95,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-30T23:44:06Z",
+      "slot": 443007015,
+      "sample_seconds": 60.0,
+      "tps": 4536.616666666667,
+      "non_vote_tps": 2367.6833333333334,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-30T23:45:06Z",
+      "slot": 443007201,
+      "sample_seconds": 60.0,
+      "tps": 4445.266666666666,
+      "non_vote_tps": 2355.516666666667,
+      "slot_time_ms": 322.5806451612903
+    },
+    {
+      "observed_at": "2026-08-30T23:46:06Z",
+      "slot": 443007390,
+      "sample_seconds": 60.0,
+      "tps": 5444.45,
+      "non_vote_tps": 3311.15,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-30T23:47:06Z",
+      "slot": 443007578,
+      "sample_seconds": 60.0,
+      "tps": 5349.366666666667,
+      "non_vote_tps": 3229.0333333333333,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-30T23:48:06Z",
+      "slot": 443007766,
+      "sample_seconds": 60.0,
+      "tps": 5344.833333333333,
+      "non_vote_tps": 3222.5333333333333,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-30T23:49:06Z",
+      "slot": 443007956,
+      "sample_seconds": 60.0,
+      "tps": 5249.75,
+      "non_vote_tps": 3099.75,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-30T23:50:06Z",
+      "slot": 443008149,
+      "sample_seconds": 60.0,
+      "tps": 5439.816666666667,
+      "non_vote_tps": 3271.0,
+      "slot_time_ms": 310.880829015544
+    },
+    {
+      "observed_at": "2026-08-30T23:51:06Z",
+      "slot": 443008335,
+      "sample_seconds": 60.0,
+      "tps": 5158.033333333334,
+      "non_vote_tps": 3058.4,
+      "slot_time_ms": 322.5806451612903
+    },
+    {
+      "observed_at": "2026-08-30T23:52:06Z",
+      "slot": 443008526,
+      "sample_seconds": 60.0,
+      "tps": 5424.1,
+      "non_vote_tps": 3270.7833333333333,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-30T23:53:06Z",
+      "slot": 443008716,
+      "sample_seconds": 60.0,
+      "tps": 4977.266666666666,
+      "non_vote_tps": 2823.5333333333333,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-30T23:54:06Z",
+      "slot": 443008906,
+      "sample_seconds": 60.0,
+      "tps": 4618.783333333334,
+      "non_vote_tps": 2499.516666666667,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-30T23:55:06Z",
+      "slot": 443009095,
+      "sample_seconds": 60.0,
+      "tps": 4447.8,
+      "non_vote_tps": 2305.2,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-30T23:56:06Z",
+      "slot": 443009283,
+      "sample_seconds": 60.0,
+      "tps": 4515.65,
+      "non_vote_tps": 2391.883333333333,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-30T23:57:06Z",
+      "slot": 443009471,
+      "sample_seconds": 60.0,
+      "tps": 3957.9,
+      "non_vote_tps": 1840.05,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-30T23:58:06Z",
+      "slot": 443009660,
+      "sample_seconds": 60.0,
+      "tps": 4292.5,
+      "non_vote_tps": 2161.55,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-30T23:59:06Z",
+      "slot": 443009851,
+      "sample_seconds": 60.0,
+      "tps": 4097.166666666667,
+      "non_vote_tps": 1944.9166666666667,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-31T00:00:06Z",
+      "slot": 443010039,
+      "sample_seconds": 60.0,
+      "tps": 4450.7,
+      "non_vote_tps": 2331.0333333333333,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-31T00:01:06Z",
+      "slot": 443010227,
+      "sample_seconds": 60.0,
+      "tps": 4847.233333333334,
+      "non_vote_tps": 2730.9333333333334,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-31T00:02:06Z",
+      "slot": 443010417,
+      "sample_seconds": 60.0,
+      "tps": 4482.766666666666,
+      "non_vote_tps": 2339.9166666666665,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-31T00:03:06Z",
+      "slot": 443010605,
+      "sample_seconds": 60.0,
+      "tps": 4360.15,
+      "non_vote_tps": 2238.45,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-31T00:04:06Z",
+      "slot": 443010794,
+      "sample_seconds": 60.0,
+      "tps": 4461.683333333333,
+      "non_vote_tps": 2333.2166666666667,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:05:06Z",
+      "slot": 443010983,
+      "sample_seconds": 60.0,
+      "tps": 4035.25,
+      "non_vote_tps": 1903.65,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:06:06Z",
+      "slot": 443011170,
+      "sample_seconds": 60.0,
+      "tps": 4128.35,
+      "non_vote_tps": 2019.8833333333334,
+      "slot_time_ms": 320.85561497326205
+    },
+    {
+      "observed_at": "2026-08-31T00:07:06Z",
+      "slot": 443011360,
+      "sample_seconds": 60.0,
+      "tps": 4614.316666666667,
+      "non_vote_tps": 2470.15,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-31T00:08:06Z",
+      "slot": 443011555,
+      "sample_seconds": 60.0,
+      "tps": 3945.6,
+      "non_vote_tps": 1748.4333333333334,
+      "slot_time_ms": 307.69230769230774
+    },
+    {
+      "observed_at": "2026-08-31T00:09:06Z",
+      "slot": 443011747,
+      "sample_seconds": 60.0,
+      "tps": 4268.833333333333,
+      "non_vote_tps": 2100.7833333333333,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-31T00:10:06Z",
+      "slot": 443011939,
+      "sample_seconds": 60.0,
+      "tps": 4271.833333333333,
+      "non_vote_tps": 2108.8,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-31T00:11:06Z",
+      "slot": 443012128,
+      "sample_seconds": 60.0,
+      "tps": 4348.4,
+      "non_vote_tps": 2214.35,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:12:06Z",
+      "slot": 443012322,
+      "sample_seconds": 60.0,
+      "tps": 4417.0,
+      "non_vote_tps": 2234.7833333333333,
+      "slot_time_ms": 309.27835051546396
+    },
+    {
+      "observed_at": "2026-08-31T00:13:06Z",
+      "slot": 443012513,
+      "sample_seconds": 60.0,
+      "tps": 4092.7166666666667,
+      "non_vote_tps": 1934.4166666666667,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-31T00:14:06Z",
+      "slot": 443012701,
+      "sample_seconds": 60.0,
+      "tps": 4250.3,
+      "non_vote_tps": 2132.7166666666667,
+      "slot_time_ms": 319.1489361702128
+    },
+    {
+      "observed_at": "2026-08-31T00:15:06Z",
+      "slot": 443012892,
+      "sample_seconds": 60.0,
+      "tps": 4328.416666666667,
+      "non_vote_tps": 2172.6666666666665,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-31T00:16:06Z",
+      "slot": 443013078,
+      "sample_seconds": 60.0,
+      "tps": 4118.016666666666,
+      "non_vote_tps": 2026.4,
+      "slot_time_ms": 322.5806451612903
+    },
+    {
+      "observed_at": "2026-08-31T00:17:06Z",
+      "slot": 443013268,
+      "sample_seconds": 60.0,
+      "tps": 4677.5,
+      "non_vote_tps": 2531.616666666667,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-31T00:18:06Z",
+      "slot": 443013459,
+      "sample_seconds": 60.0,
+      "tps": 3846.266666666667,
+      "non_vote_tps": 1693.1833333333334,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-31T00:19:06Z",
+      "slot": 443013650,
+      "sample_seconds": 60.0,
+      "tps": 3796.5333333333333,
+      "non_vote_tps": 1711.9833333333333,
+      "slot_time_ms": 314.13612565445027
+    },
+    {
+      "observed_at": "2026-08-31T00:20:06Z",
+      "slot": 443013840,
+      "sample_seconds": 60.0,
+      "tps": 3961.05,
+      "non_vote_tps": 1814.75,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-31T00:21:06Z",
+      "slot": 443014021,
+      "sample_seconds": 60.0,
+      "tps": 4315.666666666667,
+      "non_vote_tps": 2278.4166666666665,
+      "slot_time_ms": 331.49171270718233
+    },
+    {
+      "observed_at": "2026-08-31T00:22:06Z",
+      "slot": 443014213,
+      "sample_seconds": 60.0,
+      "tps": 4204.466666666666,
+      "non_vote_tps": 2038.2333333333333,
+      "slot_time_ms": 312.5
+    },
+    {
+      "observed_at": "2026-08-31T00:23:06Z",
+      "slot": 443014397,
+      "sample_seconds": 60.0,
+      "tps": 4080.983333333333,
+      "non_vote_tps": 2005.25,
+      "slot_time_ms": 326.0869565217391
+    },
+    {
+      "observed_at": "2026-08-31T00:24:06Z",
+      "slot": 443014586,
+      "sample_seconds": 60.0,
+      "tps": 3950.516666666667,
+      "non_vote_tps": 1819.3833333333334,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:25:06Z",
+      "slot": 443014771,
+      "sample_seconds": 60.0,
+      "tps": 3761.35,
+      "non_vote_tps": 1681.0666666666666,
+      "slot_time_ms": 324.3243243243243
+    },
+    {
+      "observed_at": "2026-08-31T00:26:06Z",
+      "slot": 443014961,
+      "sample_seconds": 60.0,
+      "tps": 3819.8166666666666,
+      "non_vote_tps": 1673.8833333333334,
+      "slot_time_ms": 315.7894736842105
+    },
+    {
+      "observed_at": "2026-08-31T00:27:06Z",
+      "slot": 443015150,
+      "sample_seconds": 60.0,
+      "tps": 3922.0333333333333,
+      "non_vote_tps": 1790.05,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:28:06Z",
+      "slot": 443015344,
+      "sample_seconds": 60.0,
+      "tps": 3845.366666666667,
+      "non_vote_tps": 1665.9666666666667,
+      "slot_time_ms": 309.27835051546396
+    },
+    {
+      "observed_at": "2026-08-31T00:29:06Z",
+      "slot": 443015533,
+      "sample_seconds": 60.0,
+      "tps": 4206.6,
+      "non_vote_tps": 2083.1,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:30:06Z",
+      "slot": 443015722,
+      "sample_seconds": 60.0,
+      "tps": 4240.9,
+      "non_vote_tps": 2111.5666666666666,
+      "slot_time_ms": 317.46031746031747
+    },
+    {
+      "observed_at": "2026-08-31T00:31:06Z",
+      "slot": 443015909,
+      "sample_seconds": 60.0,
+      "tps": 4040.1833333333334,
+      "non_vote_tps": 1939.2666666666667,
+      "slot_time_ms": 320.85561497326205
+    },
+    {
+      "observed_at": "2026-08-31T00:32:06Z",
+      "slot": 443016095,
+      "sample_seconds": 60.0,
+      "tps": 4250.8,
+      "non_vote_tps": 2155.7833333333333,
+      "slot_time_ms": 322.5806451612903
+    },
+    {
+      "observed_at": "2026-08-31T00:33:06Z",
+      "slot": 443016284,
+      "sample_seconds": 60.0,
+      "tps": 4501.766666666666,
+      "non_vote_tps": 2373.4333333333334,
+      "slot_time_ms": 317.46031746031747
+    }
+  ],
+  "dex_volume_history": [
+    {
+      "observed_at": "2026-08-01T00:00:00Z",
+      "value": 1300819465.65
+    },
+    {
+      "observed_at": "2026-08-02T00:00:00Z",
+      "value": 1342716803.96
+    },
+    {
+      "observed_at": "2026-08-03T00:00:00Z",
+      "value": 1703047054.88
+    },
+    {
+      "observed_at": "2026-08-04T00:00:00Z",
+      "value": 1737462185.9299998
+    },
+    {
+      "observed_at": "2026-08-05T00:00:00Z",
+      "value": 1628569944.91
+    },
+    {
+      "observed_at": "2026-08-06T00:00:00Z",
+      "value": 1371081317.1799998
+    },
+    {
+      "observed_at": "2026-08-07T00:00:00Z",
+      "value": 1354936977.02
+    },
+    {
+      "observed_at": "2026-08-08T00:00:00Z",
+      "value": 1485142236.54
+    },
+    {
+      "observed_at": "2026-08-09T00:00:00Z",
+      "value": 1338349854.98
+    },
+    {
+      "observed_at": "2026-08-10T00:00:00Z",
+      "value": 1572945121.19
+    },
+    {
+      "observed_at": "2026-08-11T00:00:00Z",
+      "value": 1640670775.28
+    },
+    {
+      "observed_at": "2026-08-12T00:00:00Z",
+      "value": 1716075356.89
+    },
+    {
+      "observed_at": "2026-08-13T00:00:00Z",
+      "value": 1933697996.16
+    },
+    {
+      "observed_at": "2026-08-14T00:00:00Z",
+      "value": 1605361456.56
+    },
+    {
+      "observed_at": "2026-08-15T00:00:00Z",
+      "value": 1169033832.04
+    },
+    {
+      "observed_at": "2026-08-16T00:00:00Z",
+      "value": 1055491742.95
+    },
+    {
+      "observed_at": "2026-08-17T00:00:00Z",
+      "value": 1474994437.3600001
+    },
+    {
+      "observed_at": "2026-08-18T00:00:00Z",
+      "value": 1838194723.04
+    },
+    {
+      "observed_at": "2026-08-19T00:00:00Z",
+      "value": 3009837694.95
+    },
+    {
+      "observed_at": "2026-08-20T00:00:00Z",
+      "value": 2806934829.33
+    },
+    {
+      "observed_at": "2026-08-21T00:00:00Z",
+      "value": 3600948276.22
+    },
+    {
+      "observed_at": "2026-08-22T00:00:00Z",
+      "value": 3732294477.7
+    },
+    {
+      "observed_at": "2026-08-23T00:00:00Z",
+      "value": 2938613605.25
+    },
+    {
+      "observed_at": "2026-08-24T00:00:00Z",
+      "value": 2996141158.64
+    },
+    {
+      "observed_at": "2026-08-25T00:00:00Z",
+      "value": 2934986439.19
+    },
+    {
+      "observed_at": "2026-08-26T00:00:00Z",
+      "value": 2351677355.0
+    },
+    {
+      "observed_at": "2026-08-27T00:00:00Z",
+      "value": 3700129857.54
+    },
+    {
+      "observed_at": "2026-08-28T00:00:00Z",
+      "value": 2590586442.2200003
+    },
+    {
+      "observed_at": "2026-08-29T00:00:00Z",
+      "value": 1670710752.31
+    },
+    {
+      "observed_at": "2026-08-30T00:00:00Z",
+      "value": 455025238.01
+    }
+  ],
+  "fees_history": [
+    {
+      "observed_at": "2026-08-01T00:00:00Z",
+      "value": 5777672.9799999995
+    },
+    {
+      "observed_at": "2026-08-02T00:00:00Z",
+      "value": 7645158.46
+    },
+    {
+      "observed_at": "2026-08-03T00:00:00Z",
+      "value": 8553924.920000002
+    },
+    {
+      "observed_at": "2026-08-04T00:00:00Z",
+      "value": 10246029.52
+    },
+    {
+      "observed_at": "2026-08-05T00:00:00Z",
+      "value": 7799459.210000001
+    },
+    {
+      "observed_at": "2026-08-06T00:00:00Z",
+      "value": 9010491.69
+    },
+    {
+      "observed_at": "2026-08-07T00:00:00Z",
+      "value": 8178846.880000001
+    },
+    {
+      "observed_at": "2026-08-08T00:00:00Z",
+      "value": 9374904.870000001
+    },
+    {
+      "observed_at": "2026-08-09T00:00:00Z",
+      "value": 9152654.089999998
+    },
+    {
+      "observed_at": "2026-08-10T00:00:00Z",
+      "value": 10500950.680000002
+    },
+    {
+      "observed_at": "2026-08-11T00:00:00Z",
+      "value": 9982997.92
+    },
+    {
+      "observed_at": "2026-08-12T00:00:00Z",
+      "value": 9680802.769999998
+    },
+    {
+      "observed_at": "2026-08-13T00:00:00Z",
+      "value": 10156026.239999995
+    },
+    {
+      "observed_at": "2026-08-14T00:00:00Z",
+      "value": 8053729.799999999
+    },
+    {
+      "observed_at": "2026-08-15T00:00:00Z",
+      "value": 8146764.1
+    },
+    {
+      "observed_at": "2026-08-16T00:00:00Z",
+      "value": 6803771.48
+    },
+    {
+      "observed_at": "2026-08-17T00:00:00Z",
+      "value": 11286044.61
+    },
+    {
+      "observed_at": "2026-08-18T00:00:00Z",
+      "value": 8775435.620000001
+    },
+    {
+      "observed_at": "2026-08-19T00:00:00Z",
+      "value": 13685173.579999996
+    },
+    {
+      "observed_at": "2026-08-20T00:00:00Z",
+      "value": 11081865.079999996
+    },
+    {
+      "observed_at": "2026-08-21T00:00:00Z",
+      "value": 13338160.879999997
+    },
+    {
+      "observed_at": "2026-08-22T00:00:00Z",
+      "value": 12028083.139999997
+    },
+    {
+      "observed_at": "2026-08-23T00:00:00Z",
+      "value": 12682017.09
+    },
+    {
+      "observed_at": "2026-08-24T00:00:00Z",
+      "value": 14507172.159999998
+    },
+    {
+      "observed_at": "2026-08-25T00:00:00Z",
+      "value": 13250596.04
+    },
+    {
+      "observed_at": "2026-08-26T00:00:00Z",
+      "value": 15209240.78
+    },
+    {
+      "observed_at": "2026-08-27T00:00:00Z",
+      "value": 16302785.520000003
+    },
+    {
+      "observed_at": "2026-08-28T00:00:00Z",
+      "value": 15728847.89
+    },
+    {
+      "observed_at": "2026-08-29T00:00:00Z",
+      "value": 11213986.819999998
+    },
+    {
+      "observed_at": "2026-08-30T00:00:00Z",
+      "value": 11318530.570000002
+    }
+  ],
+  "validators": [
+    {
+      "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
+      "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
+      "activated_stake_sol": 17203740.863076363,
+      "commission_pct": 7.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
+      "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
+      "activated_stake_sol": 16085806.760776864,
+      "commission_pct": 0.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
+      "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
+      "activated_stake_sol": 12389823.569288865,
+      "commission_pct": 0.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "JUPiTERrZqgf1jUyR7dSkhMx4Kn2qJyekWsg3LT1h4b",
+      "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+      "activated_stake_sol": 11479512.0781644,
+      "commission_pct": 5.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+      "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
+      "activated_stake_sol": 9452658.297508387,
+      "commission_pct": 0.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
+      "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+      "activated_stake_sol": 9293056.333412947,
+      "commission_pct": 7.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "CAo1dCGYrB6NhHh5xb1cGjUiu86iyCfMTENxgHumSve4",
+      "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
+      "activated_stake_sol": 9023631.153865956,
+      "commission_pct": 10.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
+      "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
+      "activated_stake_sol": 7295972.23237352,
+      "commission_pct": 5.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
+      "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
+      "activated_stake_sol": 7201761.97077962,
+      "commission_pct": 7.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
+      "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
+      "activated_stake_sol": 6589844.825678078,
+      "commission_pct": 0.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
+      "vote_pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
+      "activated_stake_sol": 6122616.97803968,
+      "commission_pct": 100.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "JD549HsbJHeEKKUrKgg4Fj2iyv2RGjsV7NTZjZUrHybB",
+      "vote_pubkey": "3JD3jMmnR6g88qff2WZ3cMHJRjJMUk9yVZtmYTYeFrXf",
+      "activated_stake_sol": 6108082.659601108,
+      "commission_pct": 0.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
+      "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+      "activated_stake_sol": 5943894.665873493,
+      "commission_pct": 5.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
+      "vote_pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
+      "activated_stake_sol": 5596480.480269895,
+      "commission_pct": 100.0,
+      "delinquent": false
+    },
+    {
+      "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
+      "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
+      "activated_stake_sol": 4821940.453101708,
+      "commission_pct": 7.0,
+      "delinquent": false
+    }
+  ],
+  "news": [
+    {
+      "title": "The Token Supercycle Is Here: Solana Brings Breakpoint 2026 to London",
+      "url": "https://solana.com/news/breakpoint-2026-london-speakers",
+      "published_at": "Thu, 27 Aug 2026 04:15:00 GMT"
+    },
+    {
+      "title": "Solana Changelog: August 20, 2026",
+      "url": "https://solana.com/news/solana-changelog-august-20-2026",
+      "published_at": "Mon, 24 Aug 2026 14:19:00 GMT"
+    },
+    {
+      "title": "Lowering Slot Time and Validators Economic",
+      "url": "https://solana.com/news/lowering-slot-time-and-validators-economic",
+      "published_at": "Wed, 19 Aug 2026 10:00:00 GMT"
+    },
+    {
+      "title": "Transaction v1 and the ALT Trade-off",
+      "url": "https://solana.com/news/transaction-v1-and-the-alt-trade-off",
+      "published_at": "Mon, 17 Aug 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Solana Changelog: August 13, 2026",
+      "url": "https://solana.com/news/solana-changelog-august-13-2026",
+      "published_at": "Thu, 13 Aug 2026 15:03:00 GMT"
+    },
+    {
+      "title": "How Meow Built Agentic Banking and Agent Payment Rails, with Brandon Arvanaghi",
+      "url": "https://solana.com/news/how-meow-built-agentic-banking-and-agent-payment-rails-with-brandon-arvanaghi",
+      "published_at": "Thu, 13 Aug 2026 02:06:00 GMT"
+    }
+  ],
+  "upgrades": [
+    {
+      "simd": "0326",
+      "title": "Alpenglow",
+      "status": "Review",
+      "created": "2025-07-25",
+      "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0326-alpenglow.md"
+    },
+    {
+      "simd": "0384",
+      "title": "Alpenglow migration",
+      "status": "Review",
+      "created": "2025-10-21",
+      "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0384-alpenglow-migration.md"
+    },
+    {
+      "simd": "0525",
+      "title": "Reduce Slot Times",
+      "status": "Draft",
+      "created": "2026-05-01",
+      "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0525-reduce-slot-times.md"
+    }
+  ],
+  "coverage": {
+    "included": [
+      "network performance and epoch progress",
+      "validator activity, stake, commission, and delinquency",
+      "SOL price and market capitalization",
+      "TVL, DEX volume, fees, protocol revenue, and stablecoin supply",
+      "official ecosystem news and SIMD upgrade status",
+      "bounded robust anomaly detection and source health"
+    ],
+    "not_included": [
+      "daily active addresses require an indexed address dataset",
+      "true Real Economic Value requires MEV/tip data and is not equated with protocol revenue",
+      "tokenized-equity volume is omitted until an authoritative no-key source is available",
+      "social sentiment is omitted because X access requires credentials and terms-sensitive collection"
+    ]
+  },
+  "methodology": {
+    "anomaly_model": "Median absolute deviation with |robust z| >= 3.5 plus explicit operational thresholds.",
+    "freshness_policy": "No last-known-good values are silently carried forward; failed source values become null.",
+    "units": "SOL values are converted from lamports. DeFiLlama and CoinGecko monetary values are nominal USD."
+  },
+  "sources": [
+    {
+      "id": "solana_rpc",
+      "label": "Solana mainnet JSON-RPC batch",
+      "url": "https://api.mainnet-beta.solana.com",
+      "fetched_at": "2026-08-31T00:34:13Z",
+      "status": "ok",
+      "latency_ms": 6975,
+      "error": null
+    },
+    {
+      "id": "defillama_tvl",
+      "label": "DeFiLlama chain TVL",
+      "url": "https://api.llama.fi/v2/chains",
+      "fetched_at": "2026-08-31T00:34:13Z",
+      "status": "ok",
+      "latency_ms": 269,
+      "error": null
+    },
+    {
+      "id": "defillama_dex",
+      "label": "DeFiLlama Solana DEX volume",
+      "url": "https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyVolume",
+      "fetched_at": "2026-08-31T00:34:14Z",
+      "status": "ok",
+      "latency_ms": 182,
+      "error": null
+    },
+    {
+      "id": "defillama_fees",
+      "label": "DeFiLlama Solana fees",
+      "url": "https://api.llama.fi/overview/fees/Solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyFees",
+      "fetched_at": "2026-08-31T00:34:14Z",
+      "status": "ok",
+      "latency_ms": 343,
+      "error": null
+    },
+    {
+      "id": "defillama_revenue",
+      "label": "DeFiLlama Solana protocol revenue",
+      "url": "https://api.llama.fi/overview/fees/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue",
+      "fetched_at": "2026-08-31T00:34:14Z",
+      "status": "ok",
+      "latency_ms": 254,
+      "error": null
+    },
+    {
+      "id": "defillama_stablecoins",
+      "label": "DeFiLlama stablecoin chains",
+      "url": "https://stablecoins.llama.fi/stablecoinchains",
+      "fetched_at": "2026-08-31T00:34:14Z",
+      "status": "ok",
+      "latency_ms": 239,
+      "error": null
+    },
+    {
+      "id": "coingecko_sol",
+      "label": "CoinGecko SOL market data",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_last_updated_at=true",
+      "fetched_at": "2026-08-31T00:34:15Z",
+      "status": "ok",
+      "latency_ms": 288,
+      "error": null
+    },
+    {
+      "id": "solana_news",
+      "label": "Solana official news RSS",
+      "url": "https://solana.com/news/rss.xml",
+      "fetched_at": "2026-08-31T00:34:15Z",
+      "status": "ok",
+      "latency_ms": 80,
+      "error": null
+    },
+    {
+      "id": "simd_0326",
+      "label": "Solana SIMD proposals/0326-alpenglow.md",
+      "url": "https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0326-alpenglow.md",
+      "fetched_at": "2026-08-31T00:34:15Z",
+      "status": "ok",
+      "latency_ms": 211,
+      "error": null
+    },
+    {
+      "id": "simd_0384",
+      "label": "Solana SIMD proposals/0384-alpenglow-migration.md",
+      "url": "https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0384-alpenglow-migration.md",
+      "fetched_at": "2026-08-31T00:34:15Z",
+      "status": "ok",
+      "latency_ms": 226,
+      "error": null
+    },
+    {
+      "id": "simd_0525",
+      "label": "Solana SIMD proposals/0525-reduce-slot-times.md",
+      "url": "https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0525-reduce-slot-times.md",
+      "fetched_at": "2026-08-31T00:34:15Z",
+      "status": "ok",
+      "latency_ms": 208,
+      "error": null
+    }
+  ],
+  "anomalies": [
+    {
+      "severity": "warning",
+      "metric": "delinquent_validator_share",
+      "value": 0.027259684361549498,
+      "rule": "delinquent validators >= 2% of observed vote accounts"
+    }
+  ]
+}
